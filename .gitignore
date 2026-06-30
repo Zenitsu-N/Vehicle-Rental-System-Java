@@ -1,0 +1,14 @@
+# Ignore Java compiled files
+bin/
+
+# Ignore SQLite local database files
+*.db
+rental.db
+
+# Ignore local portable JDK environment
+jdk8/
+
+# Ignore log files and system files
+*.log
+.DS_Store
+Thumbs.db
