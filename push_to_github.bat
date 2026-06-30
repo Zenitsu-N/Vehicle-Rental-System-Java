@@ -6,7 +6,7 @@ git add .
 git commit -m "Initial commit: Vehicle Rental System in Java Swing & JDBC"
 echo Adding remote origin...
 git remote remove origin >nul 2>&1
-git remote add origin https://github.com/Zenitsu-N/Vehicle-Rental-System-Java.git
+git remote add origin https://Zenitsu-N@github.com/Zenitsu-N/Vehicle-Rental-System-Java.git
 echo Pushing to GitHub...
 git push -u origin main
 if %ERRORLEVEL% NEQ 0 (
